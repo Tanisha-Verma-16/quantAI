@@ -138,6 +138,72 @@ export default function Dashboard() {
           </p>
         </motion.div>
 
+        {/* Navigation CTAs */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {/* Advanced Analytics CTA */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.8 }}
+          >
+            <Link
+              href="/analytics"
+              className="block p-6 glass-strong rounded-xl border-2 border-neon-purple hover:border-electric-blue transition-all duration-300 hover:shadow-neon group"
+            >
+              <div className="flex items-center gap-4">
+                <BarChart3 className="w-8 h-8 text-neon-purple group-hover:text-electric-blue transition-colors" />
+                <div className="flex-1">
+                  <div className="font-bold text-white text-xl mb-1">
+                    Advanced Analytics
+                  </div>
+                  <div className="text-sm text-gray-400">
+                    Monte Carlo, Alpha Signals, Factor Analysis & More
+                  </div>
+                </div>
+                <motion.div
+                  animate={{ x: [0, 5, 0] }}
+                  transition={{ duration: 1.5, repeat: Infinity }}
+                  className="text-electric-blue text-2xl"
+                >
+                  →
+                </motion.div>
+              </div>
+            </Link>
+          </motion.div>
+
+          {/* Portfolio Tools CTA */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.9 }}
+          >
+            <Link
+              href="/portfolio"
+              className="block p-6 glass-strong rounded-xl border-2 border-gold-accent hover:border-profit-green transition-all duration-300 hover:shadow-gold group"
+            >
+              <div className="flex items-center gap-4">
+                <Target className="w-8 h-8 text-gold-accent group-hover:text-profit-green transition-colors" />
+                <div className="flex-1">
+                  <div className="font-bold text-white text-xl mb-1">
+                    Portfolio Tools
+                  </div>
+                  <div className="text-sm text-gray-400">
+                    Multi-Ticker Comparison, Optimization & Watchlist
+                  </div>
+                </div>
+                <motion.div
+                  animate={{ x: [0, 5, 0] }}
+                  transition={{ duration: 1.5, repeat: Infinity }}
+                  className="text-profit-green text-2xl"
+                >
+                  →
+                </motion.div>
+              </div>
+            </Link>
+          </motion.div>
+        </div>
+
+
         {/* Ticker Search */}
         <div className="flex justify-center">
           <TickerSearch
@@ -326,70 +392,6 @@ export default function Dashboard() {
           </motion.div>
         </div>
 
-        {/* Navigation CTAs */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {/* Advanced Analytics CTA */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.8 }}
-          >
-            <Link
-              href="/analytics"
-              className="block p-6 glass-strong rounded-xl border-2 border-neon-purple hover:border-electric-blue transition-all duration-300 hover:shadow-neon group"
-            >
-              <div className="flex items-center gap-4">
-                <BarChart3 className="w-8 h-8 text-neon-purple group-hover:text-electric-blue transition-colors" />
-                <div className="flex-1">
-                  <div className="font-bold text-white text-xl mb-1">
-                    Advanced Analytics
-                  </div>
-                  <div className="text-sm text-gray-400">
-                    Monte Carlo, Alpha Signals, Factor Analysis & More
-                  </div>
-                </div>
-                <motion.div
-                  animate={{ x: [0, 5, 0] }}
-                  transition={{ duration: 1.5, repeat: Infinity }}
-                  className="text-electric-blue text-2xl"
-                >
-                  →
-                </motion.div>
-              </div>
-            </Link>
-          </motion.div>
-
-          {/* Portfolio Tools CTA */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.9 }}
-          >
-            <Link
-              href="/portfolio"
-              className="block p-6 glass-strong rounded-xl border-2 border-gold-accent hover:border-profit-green transition-all duration-300 hover:shadow-gold group"
-            >
-              <div className="flex items-center gap-4">
-                <Target className="w-8 h-8 text-gold-accent group-hover:text-profit-green transition-colors" />
-                <div className="flex-1">
-                  <div className="font-bold text-white text-xl mb-1">
-                    Portfolio Tools
-                  </div>
-                  <div className="text-sm text-gray-400">
-                    Multi-Ticker Comparison, Optimization & Watchlist
-                  </div>
-                </div>
-                <motion.div
-                  animate={{ x: [0, 5, 0] }}
-                  transition={{ duration: 1.5, repeat: Infinity }}
-                  className="text-profit-green text-2xl"
-                >
-                  →
-                </motion.div>
-              </div>
-            </Link>
-          </motion.div>
-        </div>
 
         {/* Footer */}
         <motion.div
